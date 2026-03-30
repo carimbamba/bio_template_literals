@@ -1,6 +1,6 @@
 # Gerador de Bio Dinâmico
 
-![Preview do Projeto](assets/Captura de tela de 2026-03-30 16-07-24.png)
+![Preview do Projeto](assets/preview.png)
 
 Uma landing page interativa que transforma entradas simples em uma biografia profissional atraente, ideal para destacar seu perfil no mercado digital.
 
@@ -36,7 +36,7 @@ Uma landing page interativa que transforma entradas simples em uma biografia pro
 - `index.html` – estrutura da página.
 - `index.css` – estilo visual e responsivo.
 - `script.js` – lógica de geração da biografia.
-- `assets/Captura de tela de 2026-03-30 16-07-24.png` – captura de tela usada como imagem de preview para README e apresentações.
+- `assets/preview.png` – captura de tela usada como imagem de preview para README e apresentações.
 
 ## Oportunidades de evolução
 
