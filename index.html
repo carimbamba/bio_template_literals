@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Bio | Sobre Nós</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="background-elements">
+        <div class="blob shape1"></div>
+        <div class="blob shape2"></div>
+        <div class="blob shape3"></div>
+    </div>
+
+    <main class="container">
+        <header>
+            <h1 class="title">Sobre Nós</h1>
+            <p class="subtitle">Crie sua biografia profissional dinamicamente com Template Literals.</p>
+        </header>
+
+        <section class="generator-section">
+            <div class="glass-card form-container">
+                <h2>Suas Informações</h2>
+                <div class="input-group">
+                    <label for="input-name">Nome Completo</label>
+                    <input type="text" id="input-name" placeholder="Ex: Maria Antonieta" autocomplete="off">
+                </div>
+                
+                <div class="input-group">
+                    <label for="input-profession">Profissão</label>
+                    <input type="text" id="input-profession" placeholder="Ex: Desenvolvedora Frontend" autocomplete="off">
+                </div>
+
+                <div class="input-group">
+                    <label for="input-city">Cidade</label>
+                    <input type="text" id="input-city" placeholder="Ex: São Paulo" autocomplete="off">
+                </div>
+            </div>
+
+            <div class="glass-card result-container">
+                <h2>Pré-visualização da Bio</h2>
+                <div class="bio-output">
+                    <p id="bio-result" class="placeholder-text">Sua biografia gerada aparecerá aqui. Comece a digitar para ver a mágica dos <code>template literals</code> em ação!</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
